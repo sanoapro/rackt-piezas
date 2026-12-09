@@ -557,10 +557,10 @@ const MOSTRAR = [   // Piezas para el cliente
     url: BASE + 'catalogo-fotografico/', interno: false, pronto: false },
   { id: 'sitio', nombre: 'Sitio web', desc: 'El sitio de RACK-T, con blog y formulario.', host: 'rackt.com.mx',
     url: 'https://www.rackt.com.mx/', interno: false, pronto: false },
-  { id: 'catalogo', nombre: 'Catálogo', desc: 'Sistemas con fotos de obra, y el PDF.', host: 'github.io',
-    url: BASE + 'catalogo/', interno: false, pronto: false,
-    enlaces: [ { nombre: 'Página', titulo: 'Catálogo RACK-T', url: BASE + 'catalogo/' },
-               { nombre: 'PDF', titulo: 'Catálogo RACK-T (PDF)', url: BASE + 'catalogo/catalogo-rackt.pdf' } ] }
+  { id: 'catalogo', nombre: 'Catálogo', desc: 'Sistemas con fotos de obra, y el PDF.', host: 'catalogo.rackt.com.mx',
+    url: 'https://catalogo.rackt.com.mx/', interno: false, pronto: false,
+    enlaces: [ { nombre: 'Página', titulo: 'Catálogo RACK-T', url: 'https://catalogo.rackt.com.mx/' },
+               { nombre: 'PDF', titulo: 'Catálogo RACK-T (PDF)', url: 'https://catalogo.rackt.com.mx/catalogo-rackt.pdf' } ] }
     // 08/12/2026: sin QR en la tarjeta doble (el botón se encimaba al texto). ./QR/catalogo.png sigue ahí y apunta al PDF.
 ];
 
